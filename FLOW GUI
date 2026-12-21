@@ -2,7 +2,7 @@ local Flow = loadstring(game:HttpGet("https://pastefy.app/yJZqVJtz/raw"))()
 
 local ui = Flow.new({
     Name = "Example UI",
-    Subtitle = "Flow Library",
+    Subtitle = "NINJAHUB",
     Key = Enum.KeyCode.RightShift,
     Accent = Color3.fromRGB(120, 170, 255),
     Sound = true,
